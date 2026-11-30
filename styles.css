@@ -432,3 +432,36 @@ h1,h2,h3,h4{color:var(--ac)}
 /* Executive Summary tags */
 .es-t{background:var(--linen);color:var(--mu)}
 .es-t.es-cur{background:var(--sand);color:var(--ac)}
+
+/* =====================================================================
+   BOLD TEXT: key phrases are wrapped in <strong> (or **like this** in the
+   page data). They use the darkest text color so they stand out, even
+   inside muted gray-brown paragraphs.
+   ===================================================================== */
+strong{font-weight:700;color:var(--tx)}
+.lead strong,.mu strong{color:var(--tx)}
+.spot strong,.spb .mu strong,.th-one strong,.lx strong{color:inherit}
+
+/* =====================================================================
+   SHORT FORMS (ERP, RMS, IDT...): site.js marks them, and hovering,
+   tapping or tabbing to one shows its full form in a frosted-glass box
+   above it. Edit the list of short forms in site.js (ABBR).
+   ===================================================================== */
+abbr.ab{text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:var(--gold);cursor:help;border-radius:3px}
+abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{text-decoration-color:currentColor}
+.ab-tip{position:fixed;left:0;top:0;z-index:300;max-width:min(300px,calc(100vw - 16px));padding:10px 14px 11px;border-radius:14px;
+ background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
+ border:1px solid rgba(255,255,255,.85);box-shadow:0 12px 32px rgba(46,16,6,.20),0 2px 6px rgba(46,16,6,.08),inset 0 1px 0 rgba(255,255,255,.9);
+ color:var(--tx);font:500 14px/1.4 Inter,system-ui,sans-serif;text-align:left;pointer-events:none;
+ opacity:0;visibility:hidden;transform:translateY(6px) scale(.97);transform-origin:var(--ax,50%) 100%;transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s}
+.ab-tip.show{opacity:1;visibility:visible;transform:none;transition:opacity .16s ease,transform .16s ease}
+.ab-tip.below{transform-origin:var(--ax,50%) 0}
+.ab-tip .ab-k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-tx);margin-bottom:2px}
+.ab-tip .ab-v{display:block;font-weight:600}
+/* little glass pointer under (or over) the box */
+.ab-tip:after{content:"";position:absolute;left:var(--ax,50%);bottom:-6px;width:12px;height:12px;margin-left:-6px;transform:rotate(45deg);
+ background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.85);border-top:0;border-left:0;border-bottom-right-radius:3px}
+.ab-tip.below:after{bottom:auto;top:-6px;transform:rotate(225deg)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.ab-tip,.ab-tip:after{background:rgba(255,255,255,.97)}}
+@media (prefers-reduced-motion:reduce){.ab-tip,.ab-tip.show{transition:none;transform:none}}
+@media print{.ab-tip{display:none}abbr.ab{text-decoration:none}}

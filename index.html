@@ -19,6 +19,8 @@ PHOTO: keep zamal-profile.jpg in the same folder as index.html (the hero loads i
 DEPLOY ON GITHUB PAGES: repo Settings > Pages > Deploy from a branch > main, / (root). File names are case-sensitive. Embed links must be https://.
 NAV: the same menu is written by hand in all six pages (Bio, Goal Statement, Program of Study, Experience, Executive Summary, Development Artifacts, Design Artifacts, Publications & Presentations) with a Résumé button that opens the PDF. If you add or rename an item, change it in every page. The menu fits on one line down to an ~1350px window; below that it switches to the menu button.
 WATERMARKS: the soft desert plants (saguaro, prickly pear, ball cactus, tumbleweed, date palm) are decorative only (class "wm", built from the hidden <svg><defs> sprite near the top of <body>, which is the same block in every page). They are hidden on phone widths. Edit the --wm-* color variables in styles.css to retint them, or delete a .wm element to remove one.
+BOLD TEXT: in plain HTML, wrap a phrase in <strong>...</strong>. In the EDIT HERE data (projects, design artifacts, education, steps; also the course list in pos.html and the roles in experience.html), wrap it in **double stars** instead.
+SHORT FORMS: ERP, RMS, IDT and the rest get a dotted underline and a glass box with the full form on hover or tap. The list (ABBR) is in site.js; add a short form there and it works on every page.
 DEPLOY ON VERCEL: push this folder to GitHub > vercel.com/new > import the repo > Framework "Other", no build command > Deploy.
 If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 -->
@@ -111,7 +113,7 @@ If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 <section id="home" class="hero has-wm"><svg class="wm wm-hero" viewBox="0 0 120 160" fill="currentColor" aria-hidden="true" focusable="false"><use href="#wm-saguaro"/></svg><div class="w hg"><div>
 <p class="eb">Instructional Designer &amp; eLearning Developer</p>
 <h1>Designing Meaningful Learning Experiences Through Technology</h1>
-<p class="lead">I combine instructional design, technology, multimedia development, and software implementation experience to create practical, engaging, and learner-centered digital learning experiences.</p>
+<p class="lead">I combine instructional design, technology, multimedia development, and software implementation experience to create <strong>practical, engaging, and learner-centered</strong> digital learning experiences.</p>
 <div class="acts"><a class="btn" href="#projects">View My Work</a><a class="btn o" id="dl" download>Download R&eacute;sum&eacute;</a><a class="tl" href="#contact">Get in Touch</a></div>
 <ul class="stats" id="stats" aria-label="At a glance"></ul></div>
 <div class="photo"><img src="zamal-profile.jpg" alt="Zamal Haider Shish" width="620" height="775" fetchpriority="high" decoding="async" onerror="this.parentNode.classList.add('miss');this.remove()"></div></div></section>
@@ -119,38 +121,38 @@ If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 
 <section id="summary" class="alt has-wm"><svg class="wm wm-sum" viewBox="0 0 100 110" fill="currentColor" aria-hidden="true" focusable="false"><use href="#wm-ball"/></svg><div class="w">
 <h2>Executive Summary</h2>
-<p class="lead">A one-page guide to who I am as a designer, what I do best, and where to find my work in this portfolio.</p>
+<p class="lead">A guide to <strong>who I am as a designer</strong>, <strong>what I do best</strong>, and <strong>where to find my work</strong> in this portfolio.</p>
 <div class="es-intro">
-<p>I am an instructional designer and eLearning developer who came to the field from ERP software implementation, where I trained more than 100 end users on complex software in real workplaces. That work shaped the question I still ask of every design: what will people be able to do when they finish?</p>
-<p>This portfolio brings together the analysis, design, development, and evaluation work from my M.S. in Instructional Design and Technology at The University of Tampa, which I complete in December 2026, along with my internship and professional experience. Each artifact comes with notes on the course, my role, and the decisions behind it.</p>
+<p>I am an <strong>instructional designer and eLearning developer</strong> who came to the field from <strong>ERP and RMS software implementation</strong>, where I trained <strong>more than 100 end users</strong> on complex software in real workplaces. That work inspired me to move into IDT, a field that aligns with my experience and has helped me expand my knowledge and open new opportunities.</p>
+<p>This portfolio brings together the <strong>analysis, design, development, and evaluation</strong> work from my <strong>M.S. in Instructional Design and Technology at The University of Tampa</strong>, which I will complete in <strong>December 2026</strong>, along with my internship and professional experience. Each artifact comes with notes on the <strong>course, my role, and the decisions behind it</strong>.</p>
 </div>
 
 <h3 class="es-h">What I do best</h3>
 <div class="es-str">
-<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h4>Making complex processes learnable</h4><p>Training ERP users taught me to turn complicated workflows into clear steps. My supply chain course does the same for new garment-industry employees.</p></article>
-<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M10 8l5 2.5-5 2.5z"/><path d="M8 20h8"/></svg></span><h4>Building interactive eLearning</h4><p>I design and develop in Articulate Storyline 360 and Rise 360, from branching simulations to responsive courses. Two of my courses earned Certificates of Excellence.</p></article>
-<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20.5 20.5l-4.9-4.9"/><path d="M8.5 13v-2M11 13V8.5M13.5 13v-3.5"/></svg></span><h4>Designing from evidence</h4><p>I start with learner analysis and test designs with real users, from a needs survey of 40 educators to an EME 603 study of accessible design for English language learners.</p></article>
-<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.6c2.6.4 4.5 2.6 4.5 5.4"/></svg></span><h4>Working with teams and clients</h4><p>I have designed with a partner, a seven-person MOOC team, and a three-person research team, and I revised my internship course with feedback from a faculty client.</p></article>
+<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><h4>Making complex processes learnable</h4><p>Training ERP users taught me to <strong>turn complicated workflows into clear steps</strong>. My supply chain course does the same for new garment-industry employees.</p></article>
+<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M10 8l5 2.5-5 2.5z"/><path d="M8 20h8"/></svg></span><h4>Building interactive eLearning</h4><p><strong>I design and develop in Articulate Storyline 360 and Rise 360</strong>, from branching simulations to responsive courses. <strong>Two of my courses earned Certificates of Excellence.</strong></p></article>
+<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20.5 20.5l-4.9-4.9"/><path d="M8.5 13v-2M11 13V8.5M13.5 13v-3.5"/></svg></span><h4>Designing from evidence</h4><p><strong>I start with learner analysis and test designs with real users</strong>, from a needs survey of 40 educators to an EME 603 study of accessible design for English language learners.</p></article>
+<article class="card es-s rv"><span class="es-i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.6c2.6.4 4.5 2.6 4.5 5.4"/></svg></span><h4>Working with teams and clients</h4><p>I have designed with a partner, <strong>a seven-person MOOC team</strong>, and a three-person research team, and I revised my internship course with <strong>feedback from a faculty client</strong>.</p></article>
 </div>
 
 <h3 class="es-h">How this portfolio is organized</h3>
 <ol class="es-map">
 <li class="card es-m rv"><span class="es-n">01</span><h4>Introduction</h4><p>Who I am, what I studied, and where I am headed.</p><p class="es-l"><a class="tl" href="bio.html">Bio</a><span aria-hidden="true"> · </span><a class="tl" href="goals.html">Goal Statement</a><span aria-hidden="true"> · </span><a class="tl" href="pos.html">Program of Study</a><span aria-hidden="true"> · </span><a class="tl" href="experience.html">Experience</a><span aria-hidden="true"> · </span><a class="tl" href="#resume">Résumé</a></p></li>
-<li class="card es-m rv"><span class="es-n">02</span><h4>Development Artifacts</h4><p>Courses and simulations I built in Storyline 360 and Rise 360. Each one opens a case study and a working demo.</p><p class="es-l"><a class="tl" href="#projects">Go to Development Artifacts <span aria-hidden="true">&rarr;</span></a></p></li>
-<li class="card es-m rv"><span class="es-n">03</span><h4>Design Artifacts</h4><p>My EME 601 design document with its needs analysis, and my personal theory of instructional design from EME 602.</p><p class="es-l"><a class="tl" href="#design">Go to Design Artifacts <span aria-hidden="true">&rarr;</span></a></p></li>
-<li class="card es-m rv"><span class="es-n">04</span><h4>Publications &amp; Presentations</h4><p>My EME 603 research report on accessible design, a recorded EME 660 presentation, and my EME 602 theory presentation.</p><p class="es-l"><a class="tl" href="#research">Go to Publications &amp; Presentations <span aria-hidden="true">&rarr;</span></a></p></li>
+<li class="card es-m rv"><span class="es-n">02</span><h4>Development Artifacts</h4><p>Courses and simulations I built in Storyline 360 and Rise 360. Each one opens <strong>a case study and a working demo</strong>.</p><p class="es-l"><a class="tl" href="#projects">Go to Development Artifacts <span aria-hidden="true">&rarr;</span></a></p></li>
+<li class="card es-m rv"><span class="es-n">03</span><h4>Design Artifacts</h4><p>My EME 601 <strong>design document with its needs analysis</strong>, and my <strong>personal theory of instructional design</strong> from EME 602.</p><p class="es-l"><a class="tl" href="#design">Go to Design Artifacts <span aria-hidden="true">&rarr;</span></a></p></li>
+<li class="card es-m rv"><span class="es-n">04</span><h4>Publications &amp; Presentations</h4><p>My EME 603 <strong>research report</strong> on accessible design, a <strong>recorded EME 660 presentation</strong>, and my EME 602 theory presentation.</p><p class="es-l"><a class="tl" href="#research">Go to Publications &amp; Presentations <span aria-hidden="true">&rarr;</span></a></p></li>
 </ol>
 <p class="mu sm es-more">Further down this page: <a class="tl" href="#skills">Skills &amp; Tools</a>, <a class="tl" href="#education">Education</a>, and <a class="tl" href="#contact">Contact</a>.</p>
 
 <h3 class="es-h">Trends and approaches behind my design decisions</h3>
 <p class="mu es-sub">Foundational approaches and current trends I draw on, and the decisions they led to in my projects.</p>
 <div class="es-app">
-<article class="card es-a rv"><p class="es-t">Foundational approach</p><h4>A systematic design process (ADDIE)</h4><p>Because Professor Braathe's undergraduates needed his textbook chapters and slides in a form they could work through online, I followed the ADDIE process: I analyzed the existing materials, designed shorter interactive lessons, built them in Rise 360, and revised them with his feedback.</p><p class="es-l"><a class="tl" href="#project/retail-management-course">Retail Management Course Redesign</a></p></article>
-<article class="card es-a rv"><p class="es-t">Foundational approach</p><h4>Merrill's First Principles of Instruction</h4><p>Because the 40 educators we surveyed needed engagement strategies they could apply in their own courses, my partner and I built every lesson around a real teaching task. The course also models what it teaches, including gamification and a hands-on Quizizz activity.</p><p class="es-l"><a class="tl" href="#project/designing-for-motivation">Designing for Motivation and Engagement</a></p></article>
-<article class="card es-a rv"><p class="es-t">Foundational approach</p><h4>Cognitive information processing</h4><p>Because working memory can hold only a few new ideas at a time, I keep content short and focused. Our team chunked Leading with Emotional Intelligence into short lessons in plain language, and my EME 602 presentation gave each slide one main idea and used color to direct attention.</p><p class="es-l"><a class="tl" href="#project/leading-with-emotional-intelligence">Leading with Emotional Intelligence</a><span aria-hidden="true"> · </span><a class="tl" href="#project/cip-theory-presentation">How Memory Works</a></p></article>
-<article class="card es-a rv"><p class="es-t es-cur">Current trend</p><h4>Scenario-based and situated learning</h4><p>Because residents cannot rehearse a real hurricane, the Disaster Response Simulator lets them practice decisions in a branching story, with four lives and instant feedback on every choice. The same idea shaped my supply chain course, an on-the-job guide with visuals of the learners' own workplace.</p><p class="es-l"><a class="tl" href="#project/disaster-response-simulator">Disaster Response Simulator</a><span aria-hidden="true"> · </span><a class="tl" href="#project/supply-chain-processes">Supply Chain Processes</a></p></article>
-<article class="card es-a rv"><p class="es-t es-cur">Current trend</p><h4>Accessible, inclusive design</h4><p>Because our EME 603 study found that captions and color contrast helped English language learners understand a lesson, I build accessibility in from the start. In Leading with Emotional Intelligence, our team added AI-generated narration for ESL and auditory learners, kept navigation keyboard-friendly, and avoided timed interactions.</p><p class="es-l"><a class="tl" href="#research">EME 603 research</a><span aria-hidden="true"> · </span><a class="tl" href="#project/leading-with-emotional-intelligence">Leading with Emotional Intelligence</a></p></article>
-<article class="card es-a rv"><p class="es-t es-cur">Current trend</p><h4>User testing and iterative design</h4><p>Because a course only works if learners can use it, I test designs with real users. In EME 601, five instructors tested an early version in a formative survey, which led us to trim and reorganize the course. In the summative evaluation, 80% of respondents felt confident applying the strategies, and a think-aloud session led us to add a hands-on activity.</p><p class="es-l"><a class="tl" href="#project/designing-for-motivation">Designing for Motivation and Engagement</a><span aria-hidden="true"> · </span><a class="tl" href="#presentations">My think-aloud presentation</a></p></article>
+<article class="card es-a rv"><p class="es-t">Foundational approach</p><h4>A systematic design process (ADDIE)</h4><p>Because Professor Braathe's undergraduates needed his textbook chapters and slides in a form they could work through online, <strong>I followed the ADDIE process</strong>: I analyzed the existing materials, designed shorter interactive lessons, built them in Rise 360, and revised them with his feedback.</p><p class="es-l"><a class="tl" href="#project/retail-management-course">Retail Management Course Redesign</a></p></article>
+<article class="card es-a rv"><p class="es-t">Foundational approach</p><h4>Merrill's First Principles of Instruction</h4><p>Because the 40 educators we surveyed needed engagement strategies they could apply in their own courses, <strong>my partner and I built every lesson around a real teaching task</strong>. The course also models what it teaches, including gamification and a hands-on Quizizz activity.</p><p class="es-l"><a class="tl" href="#project/designing-for-motivation">Designing for Motivation and Engagement</a></p></article>
+<article class="card es-a rv"><p class="es-t">Foundational approach</p><h4>Cognitive information processing</h4><p>Because working memory can hold only a few new ideas at a time, <strong>I keep content short and focused</strong>. Our team chunked Leading with Emotional Intelligence into short lessons in plain language, and my EME 602 presentation gave each slide one main idea and used color to direct attention.</p><p class="es-l"><a class="tl" href="#project/leading-with-emotional-intelligence">Leading with Emotional Intelligence</a><span aria-hidden="true"> · </span><a class="tl" href="#project/cip-theory-presentation">How Memory Works</a></p></article>
+<article class="card es-a rv"><p class="es-t es-cur">Current trend</p><h4>Scenario-based and situated learning</h4><p>Because residents cannot rehearse a real hurricane, the Disaster Response Simulator lets them <strong>practice decisions in a branching story</strong>, with four lives and instant feedback on every choice. The same idea shaped my supply chain course, an on-the-job guide with visuals of the learners' own workplace.</p><p class="es-l"><a class="tl" href="#project/disaster-response-simulator">Disaster Response Simulator</a><span aria-hidden="true"> · </span><a class="tl" href="#project/supply-chain-processes">Supply Chain Processes</a></p></article>
+<article class="card es-a rv"><p class="es-t es-cur">Current trend</p><h4>Accessible, inclusive design</h4><p>Because our EME 603 study found that captions and color contrast helped English language learners understand a lesson, <strong>I build accessibility in from the start.</strong> In Leading with Emotional Intelligence, our team added AI-generated narration for ESL and auditory learners, kept navigation keyboard-friendly, and avoided timed interactions.</p><p class="es-l"><a class="tl" href="#research">EME 603 research</a><span aria-hidden="true"> · </span><a class="tl" href="#project/leading-with-emotional-intelligence">Leading with Emotional Intelligence</a></p></article>
+<article class="card es-a rv"><p class="es-t es-cur">Current trend</p><h4>User testing and iterative design</h4><p>Because a course only works if learners can use it, <strong>I test designs with real users.</strong> In EME 601, five instructors tested an early version in a formative survey, which led us to trim and reorganize the course. In the summative evaluation, <strong>80% of respondents felt confident applying the strategies</strong>, and a think-aloud session led us to add a hands-on activity.</p><p class="es-l"><a class="tl" href="#project/designing-for-motivation">Designing for Motivation and Engagement</a><span aria-hidden="true"> · </span><a class="tl" href="#presentations">My think-aloud presentation</a></p></article>
 </div>
 <p class="es-close">These approaches come from what I believe about how people learn. I explain that belief in <a class="tl" href="theory.html">My Personal Theory of Instructional Design</a>.</p>
 </div></section>
@@ -162,38 +164,38 @@ If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 
 
 <section id="projects" class="alt"><div class="w"><h2>Development Artifacts</h2>
-<p class="lead">Interactive learning I have designed and built, grouped by the tool I built it in. Each project opens a case study with its course, my role, and the design decisions behind it.</p>
+<p class="lead">Interactive learning I have designed and built, grouped by the tool I built it in. Each project opens a <strong>case study</strong> with its course, my role, and the design decisions behind it.</p>
 <div id="fl" role="group" aria-label="Filter projects"></div><p class="sr-only" id="flr" aria-live="polite"></p>
 <div id="pgroups"></div></div></section>
 <section id="design"><div class="w"><h2>Design Artifacts</h2>
-<p class="lead">How I study a learning need and plan the solution before anything is built: a full design document with its needs analysis, and the personal theory of learning behind my design decisions.</p>
+<p class="lead">How I study a learning need and plan the solution before anything is built: <strong>a full design document with its needs analysis</strong>, and <strong>the personal theory of learning behind my design decisions</strong>.</p>
 <div class="dlist" id="dg"></div></div></section>
 <section id="research" class="alt"><div class="w"><h2>Publications &amp; Presentations</h2><p class="lead">How I study learners with real data, and how I share what I learn with other designers.</p>
 <h3 class="sub">Research</h3>
-<article class="card dc rc rv"><a class="dcv" href="research/EME603-Usability-Test-Report.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="research/eme603-cover.jpg" alt="" loading="lazy" width="680" height="880"></a>
-<div class="dcb"><p class="pcat"><a class="ctag" href="pos.html#eme603" title="See EME 603 in my Program of Study">EME 603</a> Inquiry and Measurement · Fall 2025</p><h3>Inclusive Learning Experience Design: Centering Accessibility as a Core Principle</h3>
-<p class="mu">A team study of how accessibility features in instructional materials affect international English language learners at a university language institute, completed with Dr. Minkyoung Kim.</p>
+<article class="card dc rc rv"><a class="dcv" href="research/EME603-Final-Research-Report.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="research/eme603-final-cover.jpg" alt="" loading="lazy" width="680" height="880"></a>
+<div class="dcb"><p class="pcat"><a class="ctag" href="pos.html#eme603" title="See EME 603 in my Program of Study">EME 603</a> Inquiry and Measurement · Fall 2025 · Final report, December 2025</p><h3>Inclusive Learning Experience Design: Centering Accessibility as a Core Principle</h3>
+<p class="mu">A mixed-methods team study of how <strong>accessible and inaccessible digital learning materials</strong> affect the engagement, usability, and comfort of <strong>50 international students</strong> at the ELS Language Center, completed for Dr. Minkyoung Kim and approved by The University of Tampa Institutional Review Board (IRB #25-166).</p>
 <div class="facts">
-<div class="fact"><span class="fl">Research focus</span><p>Do accessibility features such as closed captions, color contrast, and readable text help English language learners understand and stay engaged with instructional materials?</p></div>
-<div class="fact"><span class="fl">Data collection</span><p>We created accessible and less accessible versions of the same instructional material and collected data with Google Forms surveys and follow-up interviews. First, we pilot-tested the survey and interview protocol with three classmates.</p></div>
-<div class="fact"><span class="fl">Analysis</span><p>Descriptive statistics for the pilot test, plus frequency counts and a thematic analysis of the interviews, aligned with the WCAG principles.</p></div>
-<div class="fact"><span class="fl">Findings</span><p>All five interview participants found closed captions helpful and said the features improved their comprehension, and 80% found color contrast helpful. Accessibility alone did not guarantee engagement: one participant still found the lesson boring.</p></div>
-<div class="fact"><span class="fl">How it shapes my design</span><p>I build accessibility in from the start and pair it with interactivity. In Leading with Emotional Intelligence, for example, our team added audio narration to support English language learners and kept navigation keyboard-friendly.</p></div>
-<div class="fact"><span class="fl">My Role</span><p>Co-researcher with Ryan L. McCalla and Jose Restrepo. I completed CITI Program training in human subjects research for this study.</p></div>
+<div class="fact"><span class="fl">Research questions</span><p>How do students describe their experiences with <strong>accessible versus inaccessible</strong> digital learning materials? Which <strong>accessibility features</strong> do they find most valuable?</p></div>
+<div class="fact"><span class="fl">Data collection</span><p>We <strong>randomly assigned 50 students</strong> to an accessible version of the same lesson (closed captions, alt text, appropriate color contrast, and screen reader friendly formatting) or a version without those features. Each student completed an <strong>online survey</strong> right afterward, and <strong>11 volunteers</strong> took part in follow-up interviews. Before the study, we pilot-tested the survey and interview protocol with three classmates.</p></div>
+<div class="fact"><span class="fl">Analysis</span><p>We compared the two groups' <strong>Likert-scale survey responses</strong> (the share of students who agreed or strongly agreed) and coded the <strong>open-ended answers and interviews for themes</strong>.</p></div>
+<div class="fact"><span class="fl">Findings</span><p>Students who used the accessible version were more positive on every key measure: <strong>83% would use similar materials again</strong> (56% in the other group), 83% found them well organized (56%), and 78% found them engaging (59%). Students named captions, alt text, readable fonts, and a clear structure as the features that helped them focus and understand. <strong>Accessibility alone did not guarantee engagement</strong>: some students still found the content itself less interesting.</p></div>
+<div class="fact"><span class="fl">How it shapes my design</span><p><strong>I build accessibility in from the start and pair it with interactivity.</strong> In Leading with Emotional Intelligence, for example, our team added audio narration to support English language learners and kept navigation keyboard-friendly.</p></div>
+<div class="fact"><span class="fl">My Role</span><p><strong>Co-researcher</strong> with Ryan L. McCalla and Jose Restrepo. I completed <strong>CITI Program training in human subjects research</strong> for this study.</p></div>
 </div>
-<p class="mu sm">The attached usability test report documents the pilot test of our study instruments: the method, the quantitative and qualitative results, and the revisions we planned.</p>
-<p class="tags"><span class="chip">Research Design</span><span class="chip">Surveys &amp; Interviews</span><span class="chip">Usability Testing</span><span class="chip">Accessibility (WCAG)</span></p>
-<div class="acts"><a class="btn" href="research/EME603-Usability-Test-Report.pdf" target="_blank" rel="noopener">Read the usability test report</a><a class="btn o" href="research/EME603-Usability-Test-Report.pdf" download>Download PDF</a></div></div></article>
+<p class="mu sm">The final report covers <strong>the full study</strong>: research questions, literature review, method, results, discussion, limitations, ethics, and the survey and interview instruments. Personal phone numbers were removed from the consent form in this public copy. A separate usability test report shows how we pilot-tested the instruments.</p>
+<p class="tags"><span class="chip">Mixed-Methods Research</span><span class="chip">Surveys &amp; Interviews</span><span class="chip">Data Analysis</span><span class="chip">Accessibility (WCAG)</span></p>
+<div class="acts"><a class="btn" href="research/EME603-Final-Research-Report.pdf" target="_blank" rel="noopener">Read the final research report</a><a class="btn o" href="research/EME603-Final-Research-Report.pdf" download>Download PDF</a><a class="btn o" href="research/EME603-Usability-Test-Report.pdf" target="_blank" rel="noopener">Pilot test report</a></div></div></article>
 <h3 class="sub" id="presentations">Presentations</h3>
 <article class="card vc2 rv"><a class="th" href="#project/cip-theory-presentation" tabindex="-1" aria-hidden="true"><img src="cip-presentation/cover.jpg" alt="" loading="lazy"></a>
 <div><p class="pcat"><a class="ctag" href="pos.html#eme602" title="See EME 602 in my Program of Study">EME 602</a> Theories of Learning and Cognition for Instruction · Fall 2026 · Class presentation</p><h3>How Memory Works: Cognitive Information Processing Theory</h3>
-<p class="mu">An animated presentation and class activity I designed, coded, and presented to teach how information moves through memory and what that means for instruction.</p>
+<p class="mu">An animated presentation and class activity <strong>I designed, coded, and presented</strong> to teach how information moves through memory and what that means for instruction.</p>
 <div class="acts"><a class="btn o" href="#project/cip-theory-presentation">View the presentation</a></div></div></article>
 <article class="card vc rv"><div class="vw"><video controls preload="metadata" poster="presentations/chapter15-poster.jpg" aria-label="Recorded presentation: Think-Aloud Observations to Improve Online Course Design"><source src="presentations/chapter15-think-aloud.mp4" type="video/mp4"><a href="presentations/chapter15-think-aloud.mp4">Download the presentation video</a></video></div>
 <div class="vb"><p class="pcat"><a class="ctag" href="pos.html#eme660" title="See EME 660 in my Program of Study">EME 660</a> Seminar in Instructional Design · Fall 2026 · Recorded presentation, 6 minutes</p><h3>Think-Aloud Observations to Improve Online Course Design</h3>
-<p class="mu">My recorded presentation of Chapter 15 of <i>Learner and User Experience Research</i> (Gregg et al., 2020) for my EME 660 classmates. I explain what a think-aloud observation is, walk through a case in which 19 students tested Canvas courses, share the five design principles that came out of it, and show how to plan, pilot, and run a test of your own.</p>
+<p class="mu">My recorded presentation of Chapter 15 of <i>Learner and User Experience Research</i> (Gregg et al., 2020) for my EME 660 classmates. I explain what a think-aloud observation is, <strong>walk through a case in which 19 students tested Canvas courses</strong>, <strong>share the five design principles</strong> that came out of it, and show how to plan, pilot, and run a test of your own.</p>
 <p class="vk"><b>The five principles:</b> use clear, consistent names; limit outside tools; follow Canvas conventions; keep related information together; and be consistent across courses.</p>
-<p class="mu sm">I used the same method in EME 601, where a think-aloud session with instructors led my team to add a hands-on activity to our course.</p>
+<p class="mu sm">I used the same method in EME 601, where a think-aloud session with instructors <strong>led my team to add a hands-on activity</strong> to our course.</p>
 <p class="mu sm">Source: Gregg, A., et al. (2020). Think-aloud observations to improve online course design: A case example and &ldquo;how-to&rdquo; guide. In M. Schmidt et al. (Eds.), <i>Learner and user experience research</i>. EdTech Books.</p></div></article>
 </div></section>
 
@@ -208,7 +210,7 @@ If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 <section id="tm" class="alt" hidden></section>
 
 <section id="contact" class="alt has-wm"><svg class="wm wm-contact" viewBox="0 0 100 130" fill="currentColor" aria-hidden="true" focusable="false"><use href="#wm-date"/></svg><div class="w cg"><div><h2>Let's Connect</h2>
-<p class="mu" style="margin-bottom:24px">I'm always interested in opportunities to create meaningful learning experiences, collaborate on instructional design projects, and continue growing in the field.</p>
+<p class="mu" style="margin-bottom:24px">I'm always interested in opportunities to <strong>create meaningful learning experiences</strong>, collaborate on instructional design projects, and continue growing in the field.</p>
 <p><b>Email:</b> <a id="em"></a></p><p><b>LinkedIn:</b> <a id="li" target="_blank" rel="noopener">Connect on LinkedIn</a></p><p><b>Location:</b> Florida, United States</p>
 <div class="acts"><a class="btn" id="em2">Email Me</a><a class="btn o" id="li2" target="_blank" rel="noopener">LinkedIn</a></div>
 <div class="rcard" id="resume"><span class="rdoc" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span><div><p class="rt">My r&eacute;sum&eacute;</p><p class="mu sm">A PDF overview of my experience, education, and skills.</p><div class="acts"><a class="btn" id="vr" target="_blank" rel="noopener">View r&eacute;sum&eacute;</a><a class="btn o" id="dl2" download>Download PDF</a></div></div></div></div>
@@ -229,33 +231,33 @@ const P=o=>({thumbnail:"",embedUrl:"",externalUrl:"",audience:"",problem:"",solu
 // caseStudy: {objectives:[], decisions:[], experience:"", evaluation:"", lessons:"", screenshots:[]}  // REPLACE WITH PROJECT SCREENSHOTS
 const PROJECTS=[
 P({slug:"designing-for-motivation",title:"Designing for Motivation and Engagement",course:"EME 601: Introduction to Instructional Design",category:"Rise 360 Course / Team Project",
- description:"A self-paced Rise 360 course that teaches K-12 and higher education educators practical strategies for keeping students motivated and engaged.",
+ description:"A self-paced Rise 360 course that teaches K-12 and higher education educators **practical strategies for keeping students motivated and engaged**.",
  thumbnail:"motivation/cover.jpg",
  tools:["Articulate Rise 360","Canvas LMS","Quizizz"],
  tags:["Rise 360","Motivation","Gamification","Educator Training"],filters:["Rise 360","Instructional Design","Higher Education"],
- role:"Co-designer and developer with Ryan McCalla. I was responsible for the visual and instructional design decisions and for justifying the design approach.",
+ role:"Co-designer and developer with Ryan McCalla. **I was responsible for the visual and instructional design decisions and for justifying the design approach.**",
  audience:"K-12 and higher education educators who want to improve student engagement in their courses.",
- outcome:"Recognized with a Certificate of Excellence from Dr. Minkyoung Kim (April 2025). The full design document is in the Design Artifacts section.",
+ outcome:"**Recognized with a Certificate of Excellence from Dr. Minkyoung Kim (April 2025).** The full design document is in the Design Artifacts section.",
  caseStudy:{
   objectives:["Explain the key concepts of student engagement","Identify student engagement challenges and analyze their causes","Explore and evaluate strategies that enhance learner engagement","Apply selected strategies to design an engaging course","Evaluate and refine a course based on the effectiveness of its engagement strategies"],
   decisions:["Built on Merrill's First Principles of Instruction, with every lesson working toward a real teaching task","Seven short lessons totaling 3 hours, from what engagement is to overcoming barriers to motivation","The course models the strategies it teaches, including gamification and a hands-on Quizizz activity","Revised after a formative survey and a think-aloud session with instructors"],
   experience:"Seven lessons with interactive content, real-world examples, flashcards and knowledge checks, a hands-on Quizizz activity, and a course evaluation.",
-  evaluation:"Five instructors tested the course in a formative survey, which led us to trim content, align it more closely with the objectives, and reorganize it. In the summative evaluation, 80% of respondents said they felt confident applying the strategies, and a think-aloud session led us to add a new hands-on activity."},
+  evaluation:"Five instructors tested the course in a formative survey, which **led us to trim content, align it more closely with the objectives, and reorganize it**. In the summative evaluation, **80% of respondents said they felt confident applying the strategies**, and a think-aloud session led us to add a new hands-on activity."},
  externalUrl:"https://share.articulate.com/kYZnOoAoXEJo2X7Aa7Gql",
  launchNote:"This course is hosted on Articulate 360 and opens in a new tab."}),
 P({slug:"leading-with-emotional-intelligence",title:"Leading with Emotional Intelligence",course:"EME 613: Open Learning Environments and Artificial Intelligence",category:"Rise 360 Course / Team MOOC",
- description:"A self-paced, team-built Rise 360 course that helps learners build emotional intelligence through short, practical lessons on personal and social competence.",
+ description:"A self-paced, team-built Rise 360 course that **helps learners build emotional intelligence** through short, practical lessons on personal and social competence.",
  thumbnail:"emotional-intelligence/assets/3182749.jpg",
  tools:["Articulate Rise 360","Generative AI (images and narration)"],
  tags:["Rise 360","Emotional Intelligence","MOOC","Accessibility","Team Project"],filters:["Rise 360","Instructional Design"],
- role:"Co-author on a seven-person team in the MS IDT course Open Learning Environments and Artificial Intelligence. I designed and developed the Improving Self-Awareness lesson.",
+ role:"Co-author on a seven-person team in the MS IDT course Open Learning Environments and Artificial Intelligence. **I designed and developed the Improving Self-Awareness lesson.**",
  audience:"Online learners who want to apply emotional intelligence at work, at home, and in daily interactions.",
  caseStudy:{
   objectives:["Recognize emotions and how they influence behavior (self-awareness)","Manage emotional reactions (self-regulation)","Build internal drive with clear goals (self-motivation)","Understand others' perspectives (empathy)","Apply core social skills such as communication and conflict management"],
   decisions:["Structured into Personal Competence and Social Competence sections","Short, chunked lessons with plain language to reduce cognitive load","Keyboard-friendly navigation and no timed interactions","Audio narration to support ESL and auditory learners"],
   experience:"Narrated lessons, videos, knowledge checks, flashcards, sorting and matching activities, scenarios and reflection prompts, ending with a final assessment and certificate of completion."},
  embedUrl:"emotional-intelligence/index.html"}),
-P({slug:"retail-management-course",title:"Retail Management Course Redesign",course:"EME 650: Field Internship in Instructional Design and Technology",category:"Rise 360 / Instructional Design",description:"A Rise 360 course I built during my internship with Braathe Enterprises, turning BMKT 415 Retailing Management textbook chapters and slides into shorter, interactive lessons.",tools:["Articulate Rise 360","AI-generated images and audio narration","Instructional design process"],tags:["Course Design","Rise 360","Higher Education","UX","Assessment"],filters:["Rise 360","Instructional Design","Higher Education"],role:"Instructional design intern",
+P({slug:"retail-management-course",title:"Retail Management Course Redesign",course:"EME 650: Field Internship in Instructional Design and Technology",category:"Rise 360 / Instructional Design",description:"A Rise 360 course I built during my internship with Braathe Enterprises, turning BMKT 415 Retailing Management textbook chapters and slides **into shorter, interactive lessons**.",tools:["Articulate Rise 360","AI-generated images and audio narration","Instructional design process"],tags:["Course Design","Rise 360","Higher Education","UX","Assessment"],filters:["Rise 360","Instructional Design","Higher Education"],role:"Instructional design intern",
  audience:"Undergraduate students in BMKT 415 – Retailing Management.",
  caseStudy:{
   objectives:["Identify retailing activities and how retailers create value","Compare types of retailers","Explain digital, multichannel and omnichannel retailing","Analyze consumer buying behavior"],
@@ -264,7 +266,7 @@ P({slug:"retail-management-course",title:"Retail Management Course Redesign",cou
  thumbnail:"retail-management/cover.jpg",
  embedUrl:"retail-management/index.html"}),
 P({slug:"email-communication-skills",title:"Professional Email Communication for Workplace Success",course:"EME 620: Introduction to Systematic Instructional Design",category:"Rise 360 Course",tools:["Articulate Rise 360"],tags:["Corporate Training","Communication","Rise 360","Microlearning"],filters:["Rise 360","Corporate Training"],
- description:"Interactive Rise 360 training that teaches employees to write, respond to, and manage professional emails in a corporate setting.",
+ description:"Interactive Rise 360 training that teaches employees to **write, respond to, and manage professional emails** in a corporate setting.",
  audience:"Employees who communicate with clients and colleagues by email, especially those new to corporate settings.",
  caseStudy:{
   objectives:["Write a professional email with all required components and no major structural errors","Compose a professional response that accurately acknowledges a client's issue","Organize emails using folders, categories and flags in Microsoft Outlook"],
@@ -272,7 +274,7 @@ P({slug:"email-communication-skills",title:"Professional Email Communication for
   experience:"Labeled graphics, tabs, accordions, a timeline, a sorting activity, an Outlook video walkthrough, and multiple-choice and matching knowledge checks."},
  thumbnail:"email-communication/cover.jpg",
  embedUrl:"email-communication/index.html"}),
-P({slug:"disaster-response-simulator",title:"Disaster Response Simulator",course:"EME 607: Introduction to Instructional Games and Simulations",category:"Interactive Storyline Simulation",description:"An interactive hurricane and disaster response learning simulation that uses scenarios and decision-making activities.",tools:["Articulate Storyline 360"],tags:["Storyline","Simulation","Scenario-Based Learning","Decision Making"],filters:["Storyline","Instructional Design"],
+P({slug:"disaster-response-simulator",title:"Disaster Response Simulator",course:"EME 607: Introduction to Instructional Games and Simulations",category:"Interactive Storyline Simulation",description:"An interactive hurricane and disaster response learning simulation that **uses scenarios and decision-making activities**.",tools:["Articulate Storyline 360"],tags:["Storyline","Simulation","Scenario-Based Learning","Decision Making"],filters:["Storyline","Instructional Design"],
  audience:"Community members and residents who want to practice safe decision-making before a real emergency.",
  caseStudy:{
   objectives:["Choose the safest response to an official hurricane warning","Plan an alternative evacuation route before leaving","Respond calmly to emergencies inside a shelter, such as power loss or an injured person"],
@@ -282,15 +284,15 @@ P({slug:"disaster-response-simulator",title:"Disaster Response Simulator",course
  spot:{img:"disaster-response/spotlight.jpg",highlights:["Branching hurricane scenario with real consequences","Four lives and instant feedback on every choice","Character selection and an expert guide"]},
  embedUrl:"disaster-response/story.html"}),
 P({slug:"supply-chain-processes",title:"Beginner's Guide to Supply Chain Processes",course:"EME 612: Media for Instruction",category:"Storyline Course / Workplace Onboarding",
- description:"An interactive Storyline 360 course that helps new merchandising and commercial employees in Bangladesh's ready-made garment (RMG) industry learn supply chain processes and standard procedures.",
+ description:"An interactive Storyline 360 course that helps new merchandising and commercial employees in Bangladesh's ready-made garment (RMG) industry **learn supply chain processes and standard procedures**.",
  thumbnail:"supply-chain/cover.jpg",
  spot:{img:"supply-chain/spotlight.jpg",cta:"Open the course",highlights:["Separate paths for the merchandising and commercial teams","Step-by-step standard operating procedures (SOPs)","Recognized with a Certificate of Excellence"]},
  tools:["Articulate Storyline 360","Review 360"],
  tags:["Storyline","Workplace Training","Onboarding","RMG Industry"],filters:["Storyline","Instructional Design","Corporate Training"],
- role:"Instructional designer and developer (individual project). The topic draws on my own years in the RMG industry.",
+ role:"**Instructional designer and developer (individual project).** The topic draws on my own years in the RMG industry.",
  audience:"New merchandising and commercial employees in RMG companies in Bangladesh, often recent graduates with limited industry experience.",
- problem:"New merchandising and commercial employees are expected to understand supply chain and commercial processes quickly, but without structured training they start work with gaps that lead to confusion, errors, and delays.",
- outcome:"Recognized with a Certificate of Excellence from Dr. Minkyoung Kim (November 2025).",
+ problem:"New merchandising and commercial employees are expected to understand supply chain and commercial processes quickly, but without structured training they start work with gaps that lead to **confusion, errors, and delays**.",
+ outcome:"**Recognized with a Certificate of Excellence from Dr. Minkyoung Kim (November 2025).**",
  caseStudy:{
   objectives:["Describe the supply chain process as it relates to merchandising and commercial operations","Identify key responsibilities in merchandising and commercial tasks","Apply standard operating procedures for order management, vendor communication, and documentation","Analyze common challenges in merchandising and commercial processes and suggest solutions"],
   decisions:["Designed as an on-the-job guide that new employees can open anytime, alongside their daily work","Separate paths for the merchandising and commercial departments, plus a lesson on how the two connect","Step-by-step standard operating procedures (SOPs) for each department","Garment-factory visuals that match the learners' real workplace"],
@@ -298,7 +300,7 @@ P({slug:"supply-chain-processes",title:"Beginner's Guide to Supply Chain Process
  externalUrl:"https://articulateusercontent.com/review/items/2ZEZT2AUXtDSsXEg/story.html",
  launchNote:"This course is hosted on Articulate 360 and opens in a new tab."}),
 P({slug:"science-of-nutrition",title:"The Science Behind Nutrition",course:"EME 610: Trends and Issues in Instructional Design and Technology",category:"Rise 360",tools:["Articulate Rise 360"],tags:["Rise 360","Nutrition"],filters:["Rise 360","Instructional Design","Higher Education"],
- description:"A Rise 360 course that teaches university faculty and students how nutrition affects health and how to make informed food choices.",
+ description:"A Rise 360 course that teaches university faculty and students **how nutrition affects health and how to make informed food choices**.",
  audience:"University faculty and students who want to practice proper nutrition.",
  caseStudy:{
   objectives:["Explain how nutritional choices impact physical, mental and emotional well-being","Describe how the body uses different nutrients","Identify the link between diet and chronic diseases such as diabetes, heart disease and obesity","Read nutrition labels and use them to make informed choices"],
@@ -307,7 +309,7 @@ P({slug:"science-of-nutrition",title:"The Science Behind Nutrition",course:"EME 
  thumbnail:"nutrition/cover.jpg",
  embedUrl:"nutrition/index.html"}),
 P({slug:"cip-theory-presentation",title:"How Memory Works: Cognitive Information Processing Theory",course:"EME 602: Theories of Learning and Cognition for Instruction",category:"Interactive Presentation / Learning Theory",
- description:"A hand-coded, animated presentation and class activity that teaches Cognitive Information Processing theory, built for EME 602 at The University of Tampa.",
+ description:"**A hand-coded, animated presentation and class activity** that teaches Cognitive Information Processing theory, built for EME 602 at The University of Tampa.",
  tools:["HTML, CSS and JavaScript","Reveal.js","SVG illustration and animation"],tags:["Learning Theory","Interactive Presentation","Web Development","Animation"],filters:["Instructional Design","Higher Education"],
  audience:"Graduate students in EME 602: Theories of Learning and Cognition for Instruction.",
  role:"Instructional designer, presenter and developer",process:[],
@@ -317,8 +319,8 @@ P({slug:"cip-theory-presentation",title:"How Memory Works: Cognitive Information
   experience:"An animated slide deck with a light and dark theme, embedded short videos, click-through question and answer cards, a score card for the activity, and speaker notes. Click inside the deck, then use the arrow keys or swipe to move through the slides."},
  thumbnail:"cip-presentation/cover.jpg",
  embedUrl:"cip-presentation/index.html"}),
-P({slug:"addie-model",title:"Introduction to the ADDIE Process",category:"Rise 360 / Microlearning",
- description:"A self-paced Rise 360 microlearning course that introduces university students to the five phases of ADDIE, a widely used instructional design process.",
+P({slug:"addie-process",title:"Introduction to the ADDIE Process",category:"Rise 360 / Microlearning",
+ description:"A self-paced Rise 360 microlearning course that introduces university students to **the five phases of ADDIE**, a widely used instructional design process.",
  tools:["Articulate Rise 360","Video and audio narration"],tags:["Rise 360","ADDIE","Microlearning","Video-Based Learning"],filters:["Rise 360","Instructional Design","Higher Education"],
  audience:"University students new to instructional design.",
  caseStudy:{
@@ -332,22 +334,22 @@ P({slug:"addie-model",title:"Introduction to the ADDIE Process",category:"Rise 3
 const DESIGN=[
 {title:"Designing for Motivation and Engagement",
  course:"EME 601 · Introduction to Instructional Design · Spring 2025",
- description:"The complete design document for a 3-hour, self-paced course that helps K-12 and higher education educators keep their students motivated and engaged, from the needs analysis through the summative evaluation.",
+ description:"**The complete design document** for a 3-hour, self-paced course that helps K-12 and higher education educators keep their students motivated and engaged, from the needs analysis through the summative evaluation.",
  context:"Team project for EME 601: Introduction to Instructional Design with Dr. Minkyoung Kim (Spring 2025), The University of Tampa.",
- conditions:"Two-person team. The needs analysis draws on survey data from 40 K-12 and higher education educators, and the course had to fit a 3-hour, self-paced format in Canvas.",
+ conditions:"Two-person team. The needs analysis draws on **survey data from 40 K-12 and higher education educators**, and the course had to fit a 3-hour, self-paced format in Canvas.",
  scope:"Needs analysis (problem, goal, learners, context, and recommended solution), task analysis, objectives, a design based on Merrill's First Principles of Instruction, assessment plan, Rise 360 materials, formative evaluation, implementation plan, and summative evaluation.",
- role:"Co-author with Ryan McCalla. I was responsible for the visual and instructional design decisions and for justifying the design approach.",
- award:"Certificate of Excellence from Dr. Minkyoung Kim for this project (April 2025).",
+ role:"**Co-author with Ryan McCalla.** I was responsible for the visual and instructional design decisions and for justifying the design approach.",
+ award:"**Certificate of Excellence from Dr. Minkyoung Kim for this project (April 2025).**",
  tags:["Needs Analysis","Design Document","Merrill's First Principles","Evaluation"],
  pdf:"design-docs/EME601-Design-Document.pdf",cover:"design-docs/eme601-cover.jpg",
  more:{href:"#project/designing-for-motivation",text:"View the Rise 360 course"}},
 {title:"My Personal Theory of Instructional Design",
  course:"EME 602 · Theories of Learning and Cognition for Instruction · Fall 2026",
- description:"My own theory of how people learn and how I design for it, grounded in the learning theories I studied in EME 602 and shown in action through examples from my projects.",
+ description:"**My own theory of how people learn and how I design for it**, grounded in the learning theories I studied in EME 602 and shown in action through examples from my projects.",
  context:"Built on my EME 602 coursework with Dr. Gunce Malan-Rush (Fall 2026), The University of Tampa: five theory papers, an annotated bibliography, class discussions, and my theory presentation.",
  conditions:"Individual work, written for this portfolio in November 2026.",
  scope:"My beliefs about learning, five design principles grounded in learning theory and research, examples from my own projects, and the questions my theory still leaves open.",
- role:"Sole author.",
+ role:"**Sole author.**",
  tags:["Learning Theory","Cognitive Information Processing","Situated Cognition","Motivation"],
  page:"theory.html",pdf:"theory/Personal-Theory-of-Instructional-Design.pdf",cover:"theory/cover.jpg"}];
 /* filter buttons above the projects: All, the tool groups, then topics. A project matches a filter when its filters list includes it. */
@@ -376,27 +378,29 @@ const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${IC
 const EDU=[
 {d:"M.S. in Instructional Design & Technology",s:"The University of Tampa",l:"Tampa, Florida, USA",y:"Expected 2026",status:"In progress",mono:"UT",pos:"pos.html",
  img:"education/ut-campus.jpg",imgAlt:"Plant Hall at The University of Tampa",
- note:"Graduate study in designing, developing, and evaluating technology-enhanced learning.",
+ note:"Graduate study in **designing, developing, and evaluating technology-enhanced learning**.",
  f:["Instructional Design","Learning Theory","eLearning Development","Multimedia","Learning Technology","Artificial Intelligence","UX / LX","Professional Portfolio Development"]},
 {d:"Bachelor of Science (Hons) in Software Engineering with Multimedia",s:"Limkokwing University of Creative Technology",l:"Cyberjaya, Malaysia",y:"2015 to 2018",status:"Conferred July 2018",mono:"LU",
  img:"education/limkokwing-campus.jpg",imgAlt:"Limkokwing University of Creative Technology campus",
- note:"Software engineering combined with multimedia design, the foundation for my work in learning technology.",
+ note:"**Software engineering combined with multimedia design**, the foundation for my work in learning technology.",
  pos:"pos.html#bsc-software-engineering",posLabel:"Show all 39 courses",
  cert:"education/bachelor-certificate.jpg",f:["Software Engineering","Multimedia","Programming","Interface Design"]},
 {d:"Foundation in Information Technology",s:"Limkokwing University of Creative Technology",l:"Cyberjaya, Malaysia",y:"2013 to 2014",status:"Awarded August 2014",mono:"LU",
  img:"education/limkokwing-campus.jpg",imgAlt:"Limkokwing University of Creative Technology campus",
- note:"One-year pre-university program in information technology, completed with full credits.",
+ note:"One-year pre-university program in information technology, **completed with full credits**.",
  pos:"pos.html#foundation-it",posLabel:"Show all 15 courses",
  cert:"education/foundation-certificate.jpg"}];
-const PHIL=[["Understand the Learner","Start with the learner, their needs, environment, prior knowledge, and performance goals."],["Design with Purpose","Every activity, interaction, and piece of content should support a clear learning objective."],["Make Learning Practical","Connect instruction to realistic tasks, decisions, and workplace situations."],["Evaluate and Improve","Observe how learners interact with the experience, collect feedback, and improve the design."]];
+const PHIL=[["Understand the Learner","Start with the learner, **their needs, environment, prior knowledge, and performance goals**."],["Design with Purpose","Every activity, interaction, and piece of content should **support a clear learning objective**."],["Make Learning Practical","Connect instruction to **realistic tasks, decisions, and workplace situations**."],["Evaluate and Improve","Observe how learners interact with the experience, **collect feedback, and improve the design**."]];
 /* hero numbers: n = the number (counts up on screen), pre/suf = text before/after it */
 const STATS=[{n:PROJECTS.filter(p=>p.filters.includes("Storyline")||p.filters.includes("Rise 360")).length,l:"Interactive eLearning projects"},{n:6,suf:"+",l:"Years of professional experience"},{n:3,pre:"~",l:"Years in ERP training and implementation"},{t:"2026",l:"M.S. in Instructional Design & Technology"}];
 /* ===== END EDIT: everything below is layout and behavior ===== */
 
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* **text** in the data above shows as bold text */
+const EB=s=>E(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
 const TBD='<span class="mu">Details to be added.</span>',chip=t=>`<span class="chip">${E(t)}</span>`;
-const list=a=>a&&a.length?`<ul>${a.map(x=>`<li>${E(x)}</li>`).join("")}</ul>`:TBD;
+const list=a=>a&&a.length?`<ul>${a.map(x=>`<li>${EB(x)}</li>`).join("")}</ul>`:TBD;
 const set=(id,a)=>{const n=$(id);for(const k in a)n[k]=a[k]};
 const LI=SITE.linkedin.startsWith("http")?SITE.linkedin:"#contact";
 $("#stats").innerHTML=STATS.map(x=>`<li><b class="sn">${x.t?E(x.t):`${E(x.pre||"")}<span data-n="${x.n}">${x.n}</span>${E(x.suf||"")}`}</b><span class="sl">${E(x.l)}</span></li>`).join("");
@@ -405,12 +409,12 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserve
 set("#dl",{href:SITE.resume});set("#dl2",{href:SITE.resume});set("#vr",{href:SITE.resume});
 set("#em",{href:"mailto:"+SITE.email,textContent:SITE.email});set("#em2",{href:"mailto:"+SITE.email});
 ["#li","#li2"].forEach(s=>$(s).href=LI);
-$("#ph4").innerHTML=PHIL.map((p,i)=>`<li class="card step rv"><span class="stn" aria-hidden="true">0${i+1}</span><h3>${p[0]}</h3><p class="mu">${p[1]}</p></li>`).join("");
+$("#ph4").innerHTML=PHIL.map((p,i)=>`<li class="card step rv"><span class="stn" aria-hidden="true">0${i+1}</span><h3>${p[0]}</h3><p class="mu">${EB(p[1])}</p></li>`).join("");
 $("#sk").innerHTML=["Instructional Design","Emerging Interests","eLearning Development","Technology","Professional"].filter(k=>SKILLS[k]).map(k=>[k,SKILLS[k]]).map(([k,v],i)=>{const [ic,sub]=SKI[k]||["spark",""];return `<div class="card sk rv${i===0?" sk-wide":""}"><div class="skh"><span class="ski">${svg(ic)}</span><div><h3>${k}</h3><p class="mu sm">${sub} · ${v.length} skills</p></div></div><p class="skc">${v.map(chip).join("")}</p></div>`}).join("");
 $("#tk").innerHTML=TOOLKIT.map(t=>`<div class="card tk2 rv"><span class="tki" style="background:${t.c};color:${t.dark?"#1f2a22":"#fff"}" aria-hidden="true">${t.m}</span><div><p class="tkn">${E(t.n)}</p><p class="mu sm">${E(t.u)}</p></div></div>`).join("");
 $("#ed").innerHTML=EDU.map((e,i)=>`<article class="edu rv"><span class="edot" aria-hidden="true"></span><div class="card ec">
 <div class="eimg" data-mono="${E(e.mono)}"><img src="${E(e.img)}" alt="${E(e.imgAlt)}" loading="lazy" onerror="this.remove()"><span class="ey">${E(e.y)}</span></div>
-<div class="eb2"><p class="est">${E(e.status)}</p><h3>${E(e.d)}</h3><p class="org">${E(e.s)}<span class="mu"> · ${E(e.l)}</span></p>${e.note?`<p class="mu">${E(e.note)}</p>`:""}
+<div class="eb2"><p class="est">${E(e.status)}</p><h3>${E(e.d)}</h3><p class="org">${E(e.s)}<span class="mu"> · ${E(e.l)}</span></p>${e.note?`<p class="mu">${EB(e.note)}</p>`:""}
 ${e.f?`<p class="ef">${e.f.map(chip).join("")}</p>`:""}${e.pos?`<a class="btn o sm2" href="${E(e.pos)}">${E(e.posLabel||"View program of study")}</a>`:""}${e.cert?`<button class="btn o sm2" data-cert="${i}" aria-label="View certificate: ${E(e.d)}">View certificate</button>`:""}</div></div></article>`).join("");
 $("#ed").onclick=ev=>{const b=ev.target.closest("[data-cert]");if(!b)return;const e=EDU[+b.dataset.cert],d=$("#certbox");
 d.querySelector("img").src=e.cert;d.querySelector("img").alt=e.d+" certificate, "+e.s;d.querySelector("h3").textContent=e.d;d.showModal()};
@@ -421,11 +425,11 @@ if(SITE.testimonials.length){const t=$("#tm");t.hidden=false;t.innerHTML=`<div c
 /* course tag: the course number links to that course on the Program of Study page */
 const ctag=c=>E(c).replace(/EME (\d{3})(?::\s*|\s*\u00b7\s*)?/,(m,n)=>`<a class="ctag" href="pos.html#eme${n}" title="See EME ${n} in my Program of Study">EME ${n}</a> `);
 const card=(p,g)=>{const tl=g&&g.tool?g.tool.toLowerCase():"",tags=p.tags.filter(t=>t.toLowerCase()!==tl),cat=(g&&g.tool?p.category.replace(new RegExp("^(Articulate )?"+g.tool+"( Course)?\\s*/?\\s*","i"),""):p.category)||tags[0]||p.category;return `<article class="card pc rv"><div class="th${p.thumbnail?"":" nt"}">${p.thumbnail?`<img src="${E(p.thumbnail)}" alt="" loading="lazy">`:`<span>${E((p.tools[0]||p.category||"Project").replace("Articulate ",""))}</span>`}</div>
-<div class="pcb"><p class="pcat">${E(cat||"Project")}</p>${p.course?`<p class="pcrs">${ctag(p.course)}</p>`:""}<h3><a href="#project/${p.slug}">${E(p.title)}</a></h3><p class="mu">${E(p.description||"Full project details are being finalized.")}</p>${tags.filter(t=>t!==cat).length?`<p class="tags">${tags.filter(t=>t!==cat).slice(0,3).map(chip).join("")}</p>`:""}
+<div class="pcb"><p class="pcat">${E(cat||"Project")}</p>${p.course?`<p class="pcrs">${ctag(p.course)}</p>`:""}<h3><a href="#project/${p.slug}">${E(p.title)}</a></h3><p class="mu">${EB(p.description||"Full project details are being finalized.")}</p>${tags.filter(t=>t!==cat).length?`<p class="tags">${tags.filter(t=>t!==cat).slice(0,3).map(chip).join("")}</p>`:""}
 <span class="pgo" aria-hidden="true">View project <span>&rarr;</span></span></div></article>`};
 const spot=p=>{const ext=!p.embedUrl&&p.externalUrl,go=ext?E(p.externalUrl):`#project/${p.slug}/demo`,nt=ext?' target="_blank" rel="noopener"':"";
 return `<article class="spot rv"><a class="spi" href="${go}"${nt} tabindex="-1" aria-hidden="true"><img src="${E(p.spot.img)}" alt="" loading="lazy"><span class="spp"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Play</span></a>
-<div class="spb"><p class="eb">Featured project</p><h3>${E(p.title)}</h3>${p.course?`<p class="pcrs">${ctag(p.course)}</p>`:""}<p class="mu">${E(p.description)}</p><ul class="hl">${p.spot.highlights.map(h=>`<li>${E(h)}</li>`).join("")}</ul>
+<div class="spb"><p class="eb">Featured project</p><h3>${E(p.title)}</h3>${p.course?`<p class="pcrs">${ctag(p.course)}</p>`:""}<p class="mu">${EB(p.description)}</p><ul class="hl">${p.spot.highlights.map(h=>`<li>${E(h)}</li>`).join("")}</ul>
 <p class="tags">${p.tags.slice(0,3).map(chip).join("")}</p><div class="acts"><a class="btn" href="${go}"${nt}>${E(p.spot.cta||"Try the simulation")}${ext?' <span aria-hidden="true">&#8599;</span><span class="sr-only"> (opens in a new tab)</span>':""}</a><a class="btn o" href="#project/${p.slug}">Read the case study</a></div></div></article>`};
 /* Storyline first, then Rise; this order is also used by Previous/Next on project pages */
 const GI=p=>{const i=GROUPS.findIndex(g=>p.filters.includes(g.tool));return i<0?99:i};PROJECTS.sort((a,b)=>GI(a)-GI(b));
@@ -445,9 +449,9 @@ const n=gs.reduce((t,g)=>t+g.vis.length,0);$("#flr").textContent=F==="All"?"":`S
 if(window.REVEAL)REVEAL($$("#pgroups .rv"))};
 renderProjects();
 /* design artifacts: the cover page beside the annotation, with links to the PDF */
-const dfact=(h,v)=>v?`<div class="fact"><span class="fl">${h}</span><p>${E(v)}</p></div>`:"";
+const dfact=(h,v)=>v?`<div class="fact"><span class="fl">${h}</span><p>${EB(v)}</p></div>`:"";
 $("#dg").innerHTML=DESIGN.map(d=>{const doc=d.page||d.pdf,nt=d.page?"":' target="_blank" rel="noopener"';return `<article class="card dc rv"><a class="dcv" href="${E(doc)}"${nt} tabindex="-1" aria-hidden="true"><img src="${E(d.cover)}" alt="" loading="lazy" width="680" height="880"></a>
-<div class="dcb"><p class="pcat">${ctag(d.course)}</p><h3>${E(d.title)}</h3><p class="mu">${E(d.description)}</p>
+<div class="dcb"><p class="pcat">${ctag(d.course)}</p><h3>${E(d.title)}</h3><p class="mu">${EB(d.description)}</p>
 <div class="facts">${dfact("Context",d.context)}${dfact("Conditions",d.conditions)}${dfact("Scope",d.scope)}${dfact("My Role",d.role)}${dfact("Recognition",d.award)}</div>
 ${d.tags&&d.tags.length?`<p class="tags">${d.tags.map(chip).join("")}</p>`:""}
 <div class="acts">${d.page?`<a class="btn" href="${E(d.page)}">Read my personal theory</a>`:`<a class="btn" href="${E(d.pdf)}" target="_blank" rel="noopener">Read the design document</a>`}${d.pdf?`<a class="btn o" href="${E(d.pdf)}" download>Download PDF</a>`:""}${d.more?`<a class="btn o" href="${E(d.more.href)}">${E(d.more.text)}</a>`:""}</div></div></article>`}).join("");
@@ -468,8 +472,8 @@ function show(slug,demo){const i=PROJECTS.findIndex(p=>p.slug===slug);if(i<0)ret
 const p=PROJECTS[i],c=p.caseStudy||{},n=PROJECTS.length,pv=PROJECTS[(i+n-1)%n],nx=PROJECTS[(i+1)%n];
 /* only sections with content are shown, so nothing says "Details to be added" */
 const has=v=>Array.isArray(v)?v.length>0:!!v;
-const body=v=>Array.isArray(v)?list(v):`<p>${E(v)}</p>`;
-const fact=(h,v)=>has(v)?`<div class="fact"><span class="fl">${h}</span>${Array.isArray(v)?`<p>${E(v.join(" · "))}</p>`:`<p>${E(v)}</p>`}</div>`:"";
+const body=v=>Array.isArray(v)?list(v):`<p>${EB(v)}</p>`;
+const fact=(h,v)=>has(v)?`<div class="fact"><span class="fl">${h}</span>${Array.isArray(v)?`<p>${EB(v.join(" · "))}</p>`:`<p>${EB(v)}</p>`}</div>`:"";
 const sec=(h,v)=>has(v)?`<div class="card sec"><h3>${h}</h3>${body(v)}</div>`:"";
 const factH=(h,v)=>v?`<div class="fact"><span class="fl">${h}</span><p>${v}</p></div>`:"";
 const facts=factH("Course",p.course?ctag(p.course):"")+fact("My Role",p.role)+fact("Audience",p.audience)+fact("Tools",p.tools)+fact("Process",p.process);
@@ -477,7 +481,7 @@ const secs=sec("The Challenge",p.problem)+sec("Learning Objectives",c.objectives
 const shots=(c.screenshots||[]).map((s,k)=>`<img src="${E(s)}" alt="${E(p.title)} screenshot ${k+1}" style="width:100%;border:1px solid var(--bd);border-radius:12px;margin-top:12px">`).join("");
 const cs=$("#cs");if(!cs.classList.contains("on"))last=document.activeElement;
 cs.innerHTML=`<div class="cw"><a class="btn o" href="#projects">&larr; Back to Projects</a>
-<div class="csh"><p class="eb">${E(p.category)}</p><h2>${E(p.title)}</h2>${p.description?`<p class="lead">${E(p.description)}</p>`:""}<p>${p.tags.map(chip).join("")}</p></div>
+<div class="csh"><p class="eb">${E(p.category)}</p><h2>${E(p.title)}</h2>${p.description?`<p class="lead">${EB(p.description)}</p>`:""}<p>${p.tags.map(chip).join("")}</p></div>
 ${facts?`<div class="facts">${facts}</div>`:""}
 <h3 id="demo">Interactive Demo</h3>${embed(p)}
 ${secs?`<div class="secs">${secs}</div>`:""}${shots}
@@ -485,7 +489,8 @@ ${secs?`<div class="secs">${secs}</div>`:""}${shots}
 cs.classList.add("on");document.body.style.overflow="hidden";cs.scrollTop=0;
 if(demo)$("#demo").scrollIntoView();else cs.focus()}
 function hide(){const cs=$("#cs");if(!cs.classList.contains("on"))return;cs.classList.remove("on");document.body.style.overflow="";if(last)last.focus()}
-const route=()=>{const m=location.hash.match(/^#project\/([\w-]+)(\/demo)?$/);m?show(m[1],!!m[2]):hide()};
+/* old links to #project/addie-model still open the renamed ADDIE project */
+const route=()=>{if(/^#project\/addie-model\b/.test(location.hash))history.replaceState(null,"",location.hash.replace("addie-model","addie-process"));const m=location.hash.match(/^#project\/([\w-]+)(\/demo)?$/);m?show(m[1],!!m[2]):hide()};
 addEventListener("hashchange",route);route();
 addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#cs").classList.contains("on"))location.hash="#projects"});
 
