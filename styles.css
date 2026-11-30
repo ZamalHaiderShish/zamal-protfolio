@@ -411,7 +411,14 @@ h1,h2,.cw .csh h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em
 @media(max-width:700px){.sp .th-p{grid-template-columns:1fr;gap:12px;padding:22px}.th-num{width:40px;height:40px;font-size:17px}.th-one{padding:24px}}
 .th-pdf{margin-top:14px}
 .th-one .th-d{margin-top:34px;padding-top:28px;border-top:1px solid rgba(247,215,171,.28)}
-.th-p .th-k+.th-work{margin-top:14px}
+.th-p .th-k+.th-work{margin-top:20px}
+/* spacing pass, Nov 30: clearer section headings and labels on the sub-pages */
+.sp .sub:not(.sb):after{content:"";display:block;width:44px;height:3px;border-radius:3px;background:var(--gold);margin-top:14px}
+.sp .lead+p,.sp .lead+.prose{margin-top:14px}
+.th-p .th-k{margin:18px 0 10px}
+.ev ul{margin:12px 0 0}
+.ev li p{margin:4px 0 0}
+
 .th-one .th-d p{font-size:clamp(18px,2vw,21px)}
 /* EME 602 assignment, shown first on the Personal Theory page */
 .pt-asg{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:28px;align-items:start;margin-top:28px;max-width:1000px;padding:24px}
