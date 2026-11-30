@@ -52,7 +52,7 @@ ABBRS();
 };
 
 /* ===== EDIT HERE: short forms. Every one found in the page text gets a dotted underline,
-   and hovering, tapping or tabbing to it shows the full form in a glass box above it. ===== */
+   and hovering, tapping or tabbing to it shows the full form in a clear glass bubble above it. ===== */
 const ABBR={
  "ERP":"Enterprise Resource Planning",
  "RMS":"Retail Management System",
@@ -109,7 +109,11 @@ function ABBRS(){
   });
  };
  tip=document.createElement("div");tip.className="ab-tip";tip.setAttribute("role","tooltip");tip.id="ab-tip";
- tip.innerHTML='<span class="ab-k"></span><span class="ab-v"></span>';document.body.appendChild(tip);
+ document.body.appendChild(tip);
+ /* the bubble is clear glass, so its text turns white over dark backgrounds (like the featured project cards):
+    light-colored text on the page means the background behind it is dark */
+ const isDark=el=>{const m=getComputedStyle(el).color.match(/[\d.]+/g);if(!m)return false;
+  const [R,G,B]=m.slice(0,3).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*R+.7152*G+.0722*B>.45};
  const place=a=>{
   const r=a.getBoundingClientRect(),tw=tip.offsetWidth,th=tip.offsetHeight,vw=document.documentElement.clientWidth,g=10;
   let x=r.left+r.width/2-tw/2;x=Math.max(8,Math.min(x,vw-tw-8));
@@ -119,7 +123,7 @@ function ABBRS(){
   tip.style.left=Math.round(x)+"px";tip.style.top=Math.round(y)+"px";
  };
  const show=a=>{clearTimeout(hideT);if(cur&&cur!==a)cur.classList.remove("on");cur=a;a.classList.add("on");
-  tip.querySelector(".ab-k").textContent=a.firstChild.nodeValue;tip.querySelector(".ab-v").textContent=a.dataset.full;
+  tip.textContent=a.dataset.full;tip.classList.toggle("dark",isDark(a));
   a.setAttribute("aria-describedby","ab-tip");place(a);tip.classList.add("show")};
  const hide=()=>{if(!cur)return;cur.classList.remove("on");cur.removeAttribute("aria-describedby");cur=null;tip.classList.remove("show")};
  const ab=e=>e.target&&e.target.closest&&e.target.closest("abbr.ab");

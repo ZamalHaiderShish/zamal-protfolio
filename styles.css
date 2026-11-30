@@ -434,36 +434,34 @@ h1,h2,h3,h4{color:var(--ac)}
 .es-t.es-cur{background:var(--sand);color:var(--ac)}
 
 /* =====================================================================
-   BOLD TEXT: key phrases are wrapped in <strong> (or **like this** in the
-   page data). They use the darkest text color so they stand out, even
-   inside muted gray-brown paragraphs.
-   ===================================================================== */
-strong{font-weight:700;color:var(--tx)}
-.lead strong,.mu strong{color:var(--tx)}
-.spot strong,.spb .mu strong,.th-one strong,.lx strong{color:inherit}
-
-/* =====================================================================
    SHORT FORMS (ERP, RMS, IDT...): site.js marks them, and hovering,
-   tapping or tabbing to one shows its full form in a frosted-glass box
-   above it. Edit the list of short forms in site.js (ABBR).
+   tapping or tabbing to one shows its full form in a clear glass bubble
+   above it, in the style of Apple's Liquid Glass. The bubble adds no color
+   of its own: the page shows through, blurred. On dark cards the text
+   turns white. Edit the list of short forms in site.js (ABBR).
    ===================================================================== */
-abbr.ab{text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:var(--gold);cursor:help;border-radius:3px}
+abbr.ab{text-decoration:underline dotted;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);cursor:help;border-radius:3px}
 abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{text-decoration-color:currentColor}
-.ab-tip{position:fixed;left:0;top:0;z-index:300;max-width:min(300px,calc(100vw - 16px));padding:10px 14px 11px;border-radius:14px;
- background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
- border:1px solid rgba(255,255,255,.85);box-shadow:0 12px 32px rgba(46,16,6,.20),0 2px 6px rgba(46,16,6,.08),inset 0 1px 0 rgba(255,255,255,.9);
- color:var(--tx);font:500 14px/1.4 Inter,system-ui,sans-serif;text-align:left;pointer-events:none;
- opacity:0;visibility:hidden;transform:translateY(6px) scale(.97);transform-origin:var(--ax,50%) 100%;transition:opacity .16s ease,transform .16s ease,visibility 0s linear .16s}
-.ab-tip.show{opacity:1;visibility:visible;transform:none;transition:opacity .16s ease,transform .16s ease}
-.ab-tip.below{transform-origin:var(--ax,50%) 0}
-.ab-tip .ab-k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-tx);margin-bottom:2px}
-.ab-tip .ab-v{display:block;font-weight:600}
-/* little glass pointer under (or over) the box */
-.ab-tip:after{content:"";position:absolute;left:var(--ax,50%);bottom:-6px;width:12px;height:12px;margin-left:-6px;transform:rotate(45deg);
- background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.85);border-top:0;border-left:0;border-bottom-right-radius:3px}
-.ab-tip.below:after{bottom:auto;top:-6px;transform:rotate(225deg)}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.ab-tip,.ab-tip:after{background:rgba(255,255,255,.97)}}
-@media (prefers-reduced-motion:reduce){.ab-tip,.ab-tip.show{transition:none;transform:none}}
+.ab-tip{position:fixed;left:0;top:0;z-index:300;max-width:min(300px,calc(100vw - 16px));padding:9px 16px 10px;border-radius:18px;isolation:isolate;
+ background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,.18));
+ -webkit-backdrop-filter:blur(20px) saturate(115%) brightness(1.04);backdrop-filter:blur(20px) saturate(115%) brightness(1.04);
+ border:1px solid rgba(255,255,255,.55);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.30),inset 0 0 14px rgba(255,255,255,.28),0 10px 30px rgba(0,0,0,.14),0 2px 6px rgba(0,0,0,.08);
+ color:#1c1c1e;font:600 14px/1.35 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.005em;text-align:center;text-shadow:0 1px 0 rgba(255,255,255,.55);
+ pointer-events:none;opacity:0;visibility:hidden;transform:translateY(5px) scale(.94);transform-origin:var(--ax,50%) 100%;
+ transition:opacity .18s ease,transform .26s cubic-bezier(.2,.9,.3,1.25),visibility 0s linear .26s}
+.ab-tip.below{transform-origin:var(--ax,50%) 0;transform:translateY(-5px) scale(.94)}
+.ab-tip.show{opacity:1;visibility:visible;transform:none;transition:opacity .18s ease,transform .26s cubic-bezier(.2,.9,.3,1.25)}
+/* light catching the top edge of the glass */
+.ab-tip:before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;pointer-events:none;
+ background:radial-gradient(120% 90% at 22% 0%,rgba(255,255,255,.55),rgba(255,255,255,0) 58%),radial-gradient(80% 70% at 100% 100%,rgba(255,255,255,.18),rgba(255,255,255,0) 60%)}
+/* on dark backgrounds (featured cards) the same clear glass, with white text */
+.ab-tip.dark{background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05)),linear-gradient(rgba(0,0,0,.20),rgba(0,0,0,.20));-webkit-backdrop-filter:blur(20px) saturate(105%);backdrop-filter:blur(20px) saturate(105%);border-color:rgba(255,255,255,.32);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 0 14px rgba(255,255,255,.10),0 10px 30px rgba(0,0,0,.30)}
+.ab-tip.dark:before{background:radial-gradient(120% 90% at 22% 0%,rgba(255,255,255,.28),rgba(255,255,255,0) 58%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.ab-tip{background:rgba(255,255,255,.94)}.ab-tip.dark{background:rgba(28,28,30,.9)}}
+@media (prefers-reduced-motion:reduce){.ab-tip,.ab-tip.show,.ab-tip.below{transition:none;transform:none}}
+@media (prefers-reduced-transparency:reduce){.ab-tip{background:rgba(255,255,255,.96);-webkit-backdrop-filter:none;backdrop-filter:none}.ab-tip.dark{background:rgba(28,28,30,.94)}}
 @media print{.ab-tip{display:none}abbr.ab{text-decoration:none}}
 
 /* Goal Statement: self-assessment badge under each skill heading */
