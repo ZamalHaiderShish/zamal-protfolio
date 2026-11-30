@@ -418,6 +418,11 @@ h1,h2,.cw .csh h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em
 .th-p .th-k{margin:18px 0 10px}
 .ev ul{margin:12px 0 0}
 .ev li p{margin:4px 0 0}
+/* case studies: Audience and the two theory fields share the second row */
+.facts.facts-th{grid-template-columns:minmax(0,1fr) minmax(0,1.525fr) minmax(0,1.525fr);margin-top:12px}
+.facts.facts-th.eq{grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts-th .fact p+p{margin-top:10px}
+@media(max-width:760px){.facts.facts-th,.facts.facts-th.eq{grid-template-columns:1fr}}
 
 .th-one .th-d p{font-size:clamp(18px,2vw,21px)}
 /* EME 602 assignment, shown first on the Personal Theory page */
