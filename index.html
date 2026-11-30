@@ -2,7 +2,7 @@
 <!--
 HOW TO USE
 FILES: keep all of these together in the same folder (the repo root on GitHub Pages):
-  index.html (home), bio.html, goals.html, pos.html (Program of Study), experience.html, theory.html (personal theory of instructional design), styles.css (shared look), site.js (shared behavior + your email, LinkedIn and resume links),
+  index.html (home), bio.html, goals.html, pos.html (Program of Study), experience.html, theory.html (personal theory of instructional design), styles.css (shared look), site.js (shared behavior + your email, LinkedIn and resume links), guide.js (the portfolio guide chat),
   zamal-profile.jpg, Zamal-Haider-Shish-Resume.pdf
 LINKS: your email, LinkedIn URL and resume file name are set once, in the SITE block at the top of site.js. They update on every page.
 HOME CONTENT: projects, design artifacts, skills and education are in the script block marked "EDIT HERE" near the bottom of this file. The hero text is plain HTML.
@@ -20,7 +20,8 @@ DEPLOY ON GITHUB PAGES: repo Settings > Pages > Deploy from a branch > main, / (
 NAV: the same menu is written by hand in all six pages (Bio, Goal Statement, Program of Study, Experience, Executive Summary, Development Artifacts, Design Artifacts, Publications & Presentations) with a Résumé button that opens the PDF. If you add or rename an item, change it in every page. The menu fits on one line down to an ~1350px window; below that it switches to the menu button.
 WATERMARKS: the soft desert plants (saguaro, prickly pear, ball cactus, tumbleweed, date palm) are decorative only (class "wm", built from the hidden <svg><defs> sprite near the top of <body>, which is the same block in every page). They are hidden on phone widths. Edit the --wm-* color variables in styles.css to retint them, or delete a .wm element to remove one.
 SHORT FORMS: ERP, RMS, IDT and the rest get a dotted underline and a clear glass bubble with the full form on hover or tap. The list (ABBR) is in site.js; add a short form there and it works on every page.
-CACHE: every page loads styles.css?v=... and site.js?v=... . After you change either file, change that v= number in all six pages so visitors get the new file right away instead of an old saved copy.
+GUIDE: guide.js adds the "Have a question?" chat button to every page. Its answers are in the A list at the top of guide.js; update them when the portfolio changes.
+CACHE: every page loads styles.css?v=..., site.js?v=... and guide.js?v=... . After you change either file, change that v= number in all six pages so visitors get the new file right away instead of an old saved copy.
 DEPLOY ON VERCEL: push this folder to GitHub > vercel.com/new > import the repo > Framework "Other", no build command > Deploy.
 If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 -->
@@ -35,9 +36,10 @@ If a demo stays blank, the host blocks iframes; use "Open Full Project" instead.
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#44190B">
 <meta property="og:url" content="https://zamalhaidershish.github.io/zamal-protfolio/"><meta property="og:image" content="https://zamalhaidershish.github.io/zamal-protfolio/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Zamal Haider Shish, Instructional Designer and eLearning Developer"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="styles.css?v=20261129d">
+<link rel="stylesheet" href="styles.css?v=20261129e">
 <script>/* old bookmarks: index.html#about and #goals now live on their own pages */if(location.hash==="#about")location.replace("bio.html");else if(location.hash==="#goals")location.replace("goals.html")</script>
-<script src="site.js?v=20261129d"></script>
+<script src="site.js?v=20261129e"></script>
+<script src="guide.js?v=20261129e" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
