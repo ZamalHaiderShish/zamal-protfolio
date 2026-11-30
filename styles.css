@@ -171,7 +171,7 @@ h1,h2,.cw .csh h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em
 .pc .pcb h3{margin:4px 0 8px;font-size:19px}
 .pc .pcb h3 a{text-decoration:none}.pc .pcb h3 a:after{content:"";position:absolute;inset:0;z-index:1}
 .pc:focus-within{outline:3px solid var(--gold-tx);outline-offset:2px}.pc h3 a:focus-visible{outline:none}
-.pcat{font-size:13px;color:var(--gold-tx);font-weight:500}
+.pcat{font-size:13px;line-height:1.45;color:var(--gold-tx);font-weight:500}
 .pc .tags{margin-top:12px}
 .pgo{margin-top:auto;padding-top:14px;font-weight:600;font-size:15px;color:var(--ac)}.pgo span{display:inline-block;transition:transform .2s}.pc:hover .pgo span{transform:translateX(4px)}
 .pc.rv,.sk.rv,.tk2.rv,.step.rv{transition:opacity .6s ease var(--d,0s),transform .5s cubic-bezier(.2,.7,.2,1) var(--d,0s),border-color .2s}
@@ -267,7 +267,8 @@ h1,h2,.cw .csh h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em
 @media(max-width:760px){.dc{grid-template-columns:1fr;gap:22px}.dcv{max-width:220px}.dc .facts{grid-template-columns:1fr}}
 
 /* course label under a project's category */
-.pcrs{font-size:13px;line-height:1.4;color:var(--mu);margin:-2px 0 8px}
+.pcrs{font-size:13px;line-height:1.55;color:var(--mu);margin:8px 0 10px;display:flex;align-items:baseline;gap:8px}
+.pcrs .ctag{flex:none;margin-right:0}
 .spb .pcrs{color:rgba(255,255,255,.72)}
 
 /* round 3: research and presentations, launch panel, quote */
@@ -534,3 +535,8 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{text-decoration-color:currentColo
 }
 @media (prefers-reduced-motion:reduce){.gd-btn,.gd-panel,.gd-lbl{transition:none}.gd-typing span{animation:none}}
 @media print{.gd-btn,.gd-panel{display:none!important}}
+
+/* Publications & Presentations: the "Research" and "Presentations" titles sit in a tinted box with an icon */
+#research .sub.sb{display:flex;align-items:center;gap:14px;padding:14px 22px;background:var(--soft);border:1px solid #EED6B8;border-radius:16px;font-size:clamp(20px,2.4vw,24px)}
+#research .sub.sb .sb-i{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#FAF6F2}
+#research .sub.sb .sb-i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
