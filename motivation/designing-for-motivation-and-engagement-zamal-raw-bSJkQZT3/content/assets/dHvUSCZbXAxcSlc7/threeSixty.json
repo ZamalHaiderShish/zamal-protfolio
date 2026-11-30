@@ -1,0 +1,216 @@
+{
+  "version": "3.92.33225.0",
+  "course_id": "6HGHV5FTUWI",
+  "title": "Final EME 612 Assignment",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Introduction/Main Menu"
+    },
+    {
+      "title": "Rise 360 Module"
+    },
+    {
+      "title": "Storyline 360"
+    },
+    {
+      "title": "Studio 360"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6TNnLSTVqxJ",
+      "title": "Welcome to Rise 360",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "660cd90pH8G",
+      "title": "Main Menu",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5x4kKE98lK4",
+      "title": "Welcome to Rise 360",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "67jyczm2FsQ",
+      "title": "Objectives",
+      "scene_index": "2.2"
+    },
+    {
+      "id": "62zF4v8Ug3O",
+      "title": "Module Lessons",
+      "scene_index": "2.3"
+    },
+    {
+      "id": "68xVbvdBpZB",
+      "title": "Starting a New Project",
+      "scene_index": "2.4"
+    },
+    {
+      "id": "5zEsWpFdRih",
+      "title": "Developing a Lesson",
+      "scene_index": "2.5"
+    },
+    {
+      "id": "5z3heonhPeL",
+      "title": "Creating a Quiz",
+      "scene_index": "2.6"
+    },
+    {
+      "id": "5bAoSN7gyve",
+      "title": "Modifying the Theme",
+      "scene_index": "2.7"
+    },
+    {
+      "id": "5eGsjLx7td4",
+      "title": "Publishing A Course",
+      "scene_index": "2.8"
+    },
+    {
+      "id": "5l5vgocvNbQ",
+      "title": "Knowledge Check",
+      "scene_index": "2.9"
+    },
+    {
+      "id": "5xRlUTIeAeu",
+      "title": "Quiz #1",
+      "scene_index": "2.10"
+    },
+    {
+      "id": "5t1XaxtCuwa",
+      "title": "Quiz #2",
+      "scene_index": "2.11"
+    },
+    {
+      "id": "5zhAVvLQSIs",
+      "title": "Quiz #3",
+      "scene_index": "2.12"
+    },
+    {
+      "id": "5wjFIxtEGvg",
+      "title": "Quiz #4",
+      "scene_index": "2.13"
+    },
+    {
+      "id": "5lm2FmjzuOu",
+      "title": "Conclusion",
+      "scene_index": "2.14"
+    },
+    {
+      "id": "6JM8R0kMvAX",
+      "title": "Welcome to Storyline 360",
+      "scene_index": "3.1"
+    },
+    {
+      "id": "6fxQxVULQCJ",
+      "title": "Objectives",
+      "scene_index": "3.2"
+    },
+    {
+      "id": "64sprPifzXj",
+      "title": "Storyline 360 Navigation",
+      "scene_index": "3.3"
+    },
+    {
+      "id": "6AFynQm6VEd",
+      "title": "Course Topics",
+      "scene_index": "3.4"
+    },
+    {
+      "id": "658o0pF2vFB",
+      "title": "Publishing Content",
+      "scene_index": "3.5"
+    },
+    {
+      "id": "5wywkLxiIl1",
+      "title": "Welcome to Studio 360",
+      "scene_index": "4.1"
+    },
+    {
+      "id": "5te2ZmBMz1D",
+      "title": "Objectives",
+      "scene_index": "4.2"
+    },
+    {
+      "id": "6SxWlyoWOvY",
+      "title": "Module Lessons",
+      "scene_index": "4.3"
+    },
+    {
+      "id": "6ZyOjhJZ4GV",
+      "title": "Quizmaker 360",
+      "scene_index": "4.4"
+    },
+    {
+      "id": "6XX8bzfrOCv",
+      "title": "Engage 360",
+      "scene_index": "4.5"
+    },
+    {
+      "id": "6TPwLUrUEjU",
+      "title": "Adjusting the Player Settings",
+      "scene_index": "4.6"
+    },
+    {
+      "id": "5btKsoduM9e",
+      "title": "Publishing Content",
+      "scene_index": "4.7"
+    },
+    {
+      "id": "6nl4UyCvfjA",
+      "title": "Knowledge Check",
+      "scene_index": "4.8"
+    },
+    {
+      "id": "6TMi3bOssOn",
+      "title": "Knowledge Check",
+      "scene_index": "4.9"
+    },
+    {
+      "id": "6XqoFs1JlhC",
+      "title": "Knowledge Check",
+      "scene_index": "4.10"
+    },
+    {
+      "id": "5iFgDulbSRu",
+      "title": "Knowledge Check",
+      "scene_index": "4.11"
+    },
+    {
+      "id": "6SsZ16fr9Vx",
+      "title": "Knowledge Check",
+      "scene_index": "4.12"
+    },
+    {
+      "id": "6rDHRnhrjo2",
+      "title": "Knowledge Check",
+      "scene_index": "4.13"
+    },
+    {
+      "id": "6DKxTDdtoL7",
+      "title": "Conclusion",
+      "scene_index": "4.14"
+    },
+    {
+      "id": "6i7ZUjK6rJ2",
+      "title": "Presenter 360",
+      "scene_index": "4.15"
+    },
+    {
+      "id": "6h92V4twVUn",
+      "title": "Presenter 360",
+      "scene_index": "4.16"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 611
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}
