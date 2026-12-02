@@ -345,7 +345,8 @@ P({slug:"cip-theory-presentation",learning:"Cognitive information processing (At
   decisions:["The deck applies the principles it teaches: one main idea per slide, color to direct attention, and stories that connect to what the audience already knows","Each slide opens in parts, so an idea appears only when it is discussed","Custom illustrations and short animated stories carry the ideas in place of long text","A two-round video activity lets the class feel the limits of attention first, then try three memory strategies and compare their scores"],
   experience:"An animated slide deck with a light and dark theme, embedded short videos, click-through question and answer cards, a score card for the activity, and speaker notes. Click inside the deck, then use the arrow keys or swipe to move through the slides."},
  thumbnail:"cip-presentation/cover.jpg",
- embedUrl:"cip-presentation/index.html"}),
+ embedUrl:"cip-presentation/index.html",
+ demoHint:"Click a slide or press → to go forward, ← to go back."}),
 P({slug:"addie-process",learning:"Cognitive load theory: microlearning keeps each lesson short and focused on a single phase.",instruction:"Microlearning: one short, focused lesson for each ADDIE phase.\nMayer's multimedia principles: each idea is explained in words and shown in pictures, through narration, short videos and visuals.\nStrategies: an interactive flowchart that shows how the phases connect, a downloadable process chart, and multiple-choice and matching questions with feedback.",conditions:"Individual project: I designed and built the whole course on my own.",scope:"Short Rise 360 lessons, one for each ADDIE phase, with audio narration, brief videos, an interactive flowchart, a downloadable process chart, knowledge checks, and a feedback survey.",title:"Introduction to the ADDIE Process",category:"Rise 360 / Microlearning",
  description:"A self-paced Rise 360 microlearning course that introduces university students to the five phases of ADDIE, a widely used instructional design process.",
  tools:["Articulate Rise 360","Video and audio narration"],tags:["Rise 360","ADDIE","Microlearning","Video-Based Learning"],filters:["Rise 360","Instructional Design","Higher Education"],
@@ -509,7 +510,7 @@ const cs=$("#cs");if(!cs.classList.contains("on"))last=document.activeElement;
 cs.innerHTML=`<div class="cw"><a class="btn o" href="#projects">&larr; Back to Projects</a>
 <div class="csh"><p class="eb">${E(p.category)}</p><h2>${E(p.title)}</h2>${p.description?`<p class="lead">${EB(p.description)}</p>`:""}<p>${p.tags.map(chip).join("")}</p></div>
 ${facts?`<div class="facts">${facts}</div>`:""}${tfacts?`<div class="facts facts-th${p.course?"":" eq"}">${tfacts}</div>`:""}
-<h3 id="demo">Interactive Demo</h3>${embed(p)}
+${p.demoHint?`<div class="demo-h"><h3 id="demo">Interactive Demo</h3><p class="demo-hint">${EB(p.demoHint).replace(/[←→]/g,"<kbd>$&</kbd>")}</p></div>`:`<h3 id="demo">Interactive Demo</h3>`}${embed(p)}
 ${secs?`<div class="secs">${secs}</div>`:""}${shots}
 <div class="pn"><a class="btn o" href="#project/${pv.slug}">&larr; ${E(pv.title)}</a><a class="btn o" href="#project/${nx.slug}">${E(nx.title)} &rarr;</a></div></div>`;
 cs.classList.add("on");document.body.style.overflow="hidden";cs.scrollTop=0;
@@ -519,6 +520,8 @@ function hide(){const cs=$("#cs");if(!cs.classList.contains("on"))return;cs.clas
 const route=()=>{if(/^#project\/addie-model\b/.test(location.hash))history.replaceState(null,"",location.hash.replace("addie-model","addie-process"));const m=location.hash.match(/^#project\/([\w-]+)(\/demo)?$/);m?show(m[1],!!m[2]):hide()};
 addEventListener("hashchange",route);route();
 addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#cs").classList.contains("on"))location.hash="#projects"});
+/* CIP presentation: the left and right arrow keys move the slides without clicking into the deck first */
+addEventListener("keydown",e=>{if((e.key!=="ArrowLeft"&&e.key!=="ArrowRight")||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.defaultPrevented)return;const t=e.target;if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;const f=$('#cs.on iframe[src*="cip-presentation/"]');if(!f)return;const r=f.getBoundingClientRect();if(r.bottom<60||r.top>innerHeight-60)return;let R;try{R=f.contentWindow.Reveal}catch(_){return}if(!R)return;e.preventDefault();const fw=e.key==="ArrowRight";if(typeof R.triggerKey==="function")R.triggerKey(fw?39:37);else if(fw)R.right();else R.left()});
 
 /* contact form: opens the visitor's email app */
 $("#cf").onsubmit=e=>{e.preventDefault();const f=e.target.elements;location.href=`mailto:${SITE.email}?subject=${encodeURIComponent(f.s.value)}&body=${encodeURIComponent(f.m.value+"\n\n"+f.n.value+" ("+f.e.value+")")}`};

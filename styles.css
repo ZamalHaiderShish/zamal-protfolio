@@ -583,3 +583,9 @@ abbr.ab:hover,abbr.ab:focus-visible,abbr.ab.on{text-decoration-color:currentColo
 #research .sub.sb{display:flex;align-items:center;gap:14px;padding:14px 22px;background:var(--soft);border:1px solid #EED6B8;border-radius:16px;font-size:clamp(20px,2.4vw,24px)}
 #research .sub.sb .sb-i{flex:none;width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:var(--ac);color:#FAF6F2}
 #research .sub.sb .sb-i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* case study: short navigation note to the right of the Interactive Demo heading (CIP presentation) */
+.cw .demo-h{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;margin:32px 0 12px}
+.cw .demo-h h3#demo{margin:0}
+.demo-hint{margin:0;font-size:14px;color:var(--mu)}
+.demo-hint kbd{display:inline-block;min-width:1.7em;padding:0 6px;border:1px solid var(--bd);border-bottom-width:2px;border-radius:5px;background:var(--page);font:inherit;font-size:13px;line-height:1.5;text-align:center;color:var(--tx)}
